@@ -1,1 +1,1 @@
-# Chaos-Chua-Attractor
+# Deterministic chaos-Chua's attractor
